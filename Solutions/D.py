@@ -1,4 +1,8 @@
 ''' Author: Somesh Raj — Created on 19-10-2025 '''
+
+# Logic : Turn-Based Game Simulation with Range and Bisect Optimization
+
+
 import sys, threading, bisect
 rg = range
 

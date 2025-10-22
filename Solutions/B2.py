@@ -1,5 +1,7 @@
 ''' Author: Somesh Raj, Created on 18-10-2025 '''
 
+# Logic - factorization + combinatorial DP/DFS.
+
 import sys, random, math
 sys.setrecursionlimit(10**7)
 MOD = 10**9 + 7

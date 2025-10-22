@@ -1,5 +1,7 @@
 ''' Author - Somesh Raj, Created on 18-10-2025 '''
 
+# Logic : constructs the required sequence based on given parameters. (Constructive Sequence Generation)
+
 import sys
 
 def a1():

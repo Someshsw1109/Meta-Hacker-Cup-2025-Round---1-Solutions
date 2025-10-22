@@ -1,4 +1,7 @@
 ''' Author: Somesh Raj, Created on 19-10-2025 '''
+
+# Logic : Prefix XOR with Frequency-Based Combinatorial Counting
+
 import sys, threading, math, itertools, functools, operator
 rg = range
 
